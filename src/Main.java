@@ -3,9 +3,10 @@ import Problema1.CotxeTest;
 import Problema2.PermisConduir;
 import Problema2.PermisTest;
 import Problema3.CotxePermis;
+import Problema5.Triangle;
+import Problema6.Comptador;
 
 import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
@@ -24,6 +25,9 @@ public class Main {
                     01- Cotxe
                     02- Permís
                     03- Permís Cotxe
+                    04- Preguntes
+                    05- Triangle
+                    06- 
                     13- Exit
                     """);
             exercici = scanner.nextInt();
@@ -60,11 +64,27 @@ public class Main {
                             """);
                     break;
                 case 5:
-
+                    System.out.println("""
+                            Triangle de costat 1: 6
+                            Triangle de costat 2: 8
+                            Triangle de costat 3: 5
+                            
+                            
+                            """);
+                    Triangle triangle = new Triangle(6,8,5);
+                    System.out.println("El perimetre: " + triangle.perimetre());
+                    System.out.println("L'Area: " + triangle.area());
                     break;
                 case 6:
+                    Comptador comptador = new Comptador();
+                    System.out.println(comptador.getNumComptador());
+                    comptador.setNumComptador((byte)9);
+                    System.out.println(comptador.getNumComptador());
+                    comptador.incrementarNumComptador();
+                    System.out.println(comptador.getNumComptador());
                     break;
                 case 7:
+
                     break;
                 case 8:
                     break;
