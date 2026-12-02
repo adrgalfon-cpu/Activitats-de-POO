@@ -5,6 +5,7 @@ import Problema2.PermisTest;
 import Problema3.CotxePermis;
 import Problema5.Triangle;
 import Problema6.Comptador;
+import Problema7.BiComptador;
 
 import java.util.Scanner;
 public class Main {
@@ -84,7 +85,13 @@ public class Main {
                     System.out.println(comptador.getNumComptador());
                     break;
                 case 7:
-
+                    Comptador comptador1 = new Comptador();
+                    Comptador comptador2 = new Comptador();
+                    BiComptador comptadorDoble = new BiComptador(comptador1,comptador2);
+                    for (int i = 0; i < 100; i++) {
+                        System.out.println(comptador1.getNumComptador()+""+comptador2.getNumComptador());
+                        comptador1.incrementarNumComptador();
+                    }
                     break;
                 case 8:
                     break;
