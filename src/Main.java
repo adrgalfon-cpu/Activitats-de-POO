@@ -23,6 +23,7 @@ public class Main {
                     
                     01- Cotxe
                     02- Permís
+                    03- Permís Cotxe
                     13- Exit
                     """);
             exercici = scanner.nextInt();
@@ -39,6 +40,41 @@ public class Main {
                     break;
                 case 3:
                     CotxePermis.main(noArgs);
+                    break;
+                case 4:
+                    System.out.println("""
+                            • Quants objectes Alumne es creen al programa?
+                              
+                                Es creen 5
+                                
+                            • Les assignacions entre variables del tipus Alumne 
+                              (com per exemple alumne3 = alumne1) fan una còpia de l'objecte?
+                                
+                                No, només agafen la referencia del lloc en memoria
+                                
+                            • Les assignacions entre variables del tipus Alumne (com per exemple alumne3 = alumne1)
+                              fan que les dues variables apuntin al mateix objecte 
+                              (és a dir podem accedir al mateix objecte amb els dos noms: alumne1 i alumne3)?
+                              
+                                Si
+                            """);
+                    break;
+                case 5:
+
+                    break;
+                case 6:
+                    break;
+                case 7:
+                    break;
+                case 8:
+                    break;
+                case 9:
+                    break;
+                case 10:
+                    break;
+                case 11:
+                    break;
+                case 12:
                     break;
                 case 13:
                     System.exit(0);
