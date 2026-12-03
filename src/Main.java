@@ -7,9 +7,12 @@ import Problema5.Triangle;
 import Problema6.Comptador;
 import Problema7.BiComptador;
 
+import java.sql.Time;
+import java.util.concurrent.*;
 import java.util.Scanner;
 public class Main {
-    public static void main(String[] args) {
+    public static void main(String[] args) throws InterruptedException {
+        TimeUnit time = TimeUnit.SECONDS;
         Scanner scanner = new Scanner(System.in);
         String[] noArgs = {};
         int exercici = 0;
@@ -28,7 +31,9 @@ public class Main {
                     03- Permís Cotxe
                     04- Preguntes
                     05- Triangle
-                    06- 
+                    06- Comptador 0-9
+                    07- Comptador Doble 0-9 0-9 
+                    08- Player + Position
                     13- Exit
                     """);
             exercici = scanner.nextInt();
@@ -88,12 +93,17 @@ public class Main {
                     Comptador comptador1 = new Comptador();
                     Comptador comptador2 = new Comptador();
                     BiComptador comptadorDoble = new BiComptador(comptador1,comptador2);
-                    for (int i = 0; i < 100; i++) {
-                        System.out.println(comptador1.getNumComptador()+""+comptador2.getNumComptador());
-                        comptador1.incrementarNumComptador();
+                    System.out.println("Incrementem 12 vegades");
+                    for (int i = 0; i < 12; i++) {
+                        comptadorDoble.augmentarBiComptador();
                     }
+                    System.out.println("Numero Segon: " + comptadorDoble.getComptador2());
+                    System.out.println("Numero Primer: " + comptadorDoble.getComptador1());
+                    System.out.println(comptadorDoble.getBiComptador());
+                    time.sleep(2);
                     break;
                 case 8:
+
                     break;
                 case 9:
                     break;

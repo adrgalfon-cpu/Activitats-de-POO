@@ -10,6 +10,18 @@ public class BiComptador {
         this.c2 = c2;
     }
     public void augmentarBiComptador(){
-        this.c2.incrementarNumComptador();
+        if(c1.getNumComptador()==9){
+            c2.incrementarNumComptador();
+        }
+        c1.incrementarNumComptador();
+    }
+    public int getBiComptador(){
+        return (c2.getNumComptador()*10)+(c1.getNumComptador());
+    }
+    public int getComptador2(){
+        return c2.getNumComptador();
+    }
+    public int getComptador1(){
+        return c1.getNumComptador();
     }
 }
