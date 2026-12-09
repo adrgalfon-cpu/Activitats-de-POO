@@ -28,7 +28,12 @@ public class Player {
     public void fall(){
         position.incY();
     }
-
+    @Override
+    public String toString(){
+        String output = "Player Name: " + getName() +
+                        "\nPlayer Position: X = " + position.getX() +" Y= "+ position.getY();
+        return output;
+    }
 
 
 }

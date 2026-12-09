@@ -6,6 +6,7 @@ import Problema3.CotxePermis;
 import Problema5.Triangle;
 import Problema6.Comptador;
 import Problema7.BiComptador;
+import Problema9.Game;
 
 import java.sql.Time;
 import java.util.concurrent.*;
@@ -106,7 +107,7 @@ public class Main {
                     break;
                 case 8:
                 case 9:
-                    System.out.println("halo!!");
+                    Game.main(noArgs);
                     break;
                 case 10:
                     break;
