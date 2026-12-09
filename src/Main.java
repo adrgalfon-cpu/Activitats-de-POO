@@ -33,7 +33,9 @@ public class Main {
                     05- Triangle
                     06- Comptador 0-9
                     07- Comptador Doble 0-9 0-9 
-                    08- Player + Position
+                    08- És part de 09
+                    09- Game, Player i Position
+                    10- 
                     13- Exit
                     """);
             exercici = scanner.nextInt();
@@ -103,9 +105,8 @@ public class Main {
                     time.sleep(2);
                     break;
                 case 8:
-
-                    break;
                 case 9:
+                    System.out.println("halo!!");
                     break;
                 case 10:
                     break;
